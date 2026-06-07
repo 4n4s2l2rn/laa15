@@ -1,0 +1,31 @@
+# APK files (too large for GitHub, download separately)
+apk/*.apk
+
+# Burp certificate files (sensitive)
+*.der
+*.pem
+*.p12
+*.cer
+*.0
+
+# frida-server binary (too large, download separately)
+frida-server*
+
+# Screenshots (add your own)
+screenshots/*.png
+screenshots/*.jpg
+!screenshots/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Logs
+*.log
